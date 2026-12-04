@@ -23,7 +23,7 @@
       "version": "2.54.0"
     },
     "Iceweasel": {
-      "version": "161.0"
+      "version": "161.0.1"
     },
     "MNN": {
       "version": "3.6.2"
@@ -35,7 +35,7 @@
       "version": "46.3"
     },
     "PaddleOCR": {
-      "version": "3.7.0"
+      "version": "3.8.0"
     },
     "Python": {
       "version": "3.14.10"
@@ -122,7 +122,7 @@
       "version": "1.6.1"
     },
     "shaderc": {
-      "version": "2026.4"
+      "version": "2026.5"
     },
     "spirv-cross": {
       "version": "1.4.363.0"
