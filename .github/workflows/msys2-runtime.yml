@@ -9,7 +9,7 @@ jobs:
     steps:
     - name: Prepare
       run: git config --global core.autocrlf false
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     - name: Build
       run: |
         C:\msys64\usr\bin\bash -lc 'pacman -Syu --noconfirm'
