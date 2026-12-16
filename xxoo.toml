@@ -53,11 +53,6 @@ source = 'regex'
 url = 'https://sourceforge.net/projects/libportable/files/Iceweasel'
 regex = 'Iceweasel ([\d\.]+)'
 
-[ComfyUI]
-source = 'regex'
-url = 'https://github.com/comfyanonymous/ComfyUI/tags'
-regex = 'releases/tag/v([\d\.]+)"'
-
 # toy
 [Rust]
 source = 'regex'
@@ -67,7 +62,7 @@ regex = 'releases/tag/([\d\.]+)"'
 [Python]
 source = 'regex'
 url = 'https://www.python.org/downloads'
-regex = 'Python (3\.14\.[\d\.]+)'
+regex = 'Python (3\.15\.[\d\.]+)'
 
 [VapourSynth]
 source = 'regex'
