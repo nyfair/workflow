@@ -59,7 +59,7 @@
       "version": "13.1.15.0"
     },
     "foobar2000": {
-      "version": "2.26.4"
+      "version": "2.26.5"
     },
     "freetype2": {
       "version": "2.15.0"
@@ -128,7 +128,7 @@
       "version": "6.4.0.0"
     },
     "xtls": {
-      "version": "26.11.9"
+      "version": "26.12.22"
     },
     "yt-dlp": {
       "version": "2026.12.12"
